@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>me web based mario adventure ga</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+  <div id="scene"></div>
+
+  <div id="hud" class="hidden">
+    <div class="hud-top">
+      <div class="stat">
+        <span class="stat-label">SCORE</span>
+        <span id="score" class="stat-value">0</span>
+      </div>
+      <div class="stat center">
+        <span class="stat-label">SPEED</span>
+        <span id="speed" class="stat-value">1.0x</span>
+      </div>
+      <div class="stat right">
+        <span class="stat-label">BEST</span>
+        <span id="best" class="stat-value">0</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="menu" class="overlay">
+    <div class="panel">
+      <h1 class="title">me web based mario adventure ga</h1>
+      <p class="subtitle">Autonomous Cloud Build</p>
+      <p class="tagline">make me web based mario adventure game with typical mario graphics and just one level which i can play now, build it deploy it and provide me the live link</p>
+      <div class="controls">
+        <div class="ctrl"><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> steer</div>
+        <div class="ctrl"><kbd>Space</kbd> jump</div>
+      </div>
+      <button id="startBtn" class="btn">▶ START RUN</button>
+      <p class="hint">Touch: swipe left or right to steer, tap to jump.</p>
+    </div>
+  </div>
+
+  <div id="gameover" class="overlay hidden">
+    <div class="panel">
+      <h2 class="go-title">WRECKED</h2>
+      <div class="go-stats">
+        <div class="go-row"><span>Final Score</span><span id="finalScore">0</span></div>
+        <div class="go-row"><span>Best</span><span id="finalBest">0</span></div>
+      </div>
+      <button id="restartBtn" class="btn">↻ RUN AGAIN</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
